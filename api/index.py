@@ -4,8 +4,8 @@ app = Flask(__name__)
 
 @app.route('/')
 def home():
-    return 'Hello, World!'
+    return 'hello kris er kul'
 
-@app.route('/about')
-def about():
-    return 'About'
+@app.route('/hei')
+def hei():
+    return 'kris er kul yes yes'
